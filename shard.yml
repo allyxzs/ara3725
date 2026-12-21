@@ -1,0 +1,10 @@
+name: ara3725
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Moon Phases Cycle Planner — plans cycles over lunar cycles from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync) (ARA 3725, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3725:
+    main: src/main.cr
