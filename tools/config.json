@@ -1,0 +1,33 @@
+{
+ "n": 3725,
+ "name": "Moon Phases Cycle Planner",
+ "function": "plans cycles over lunar cycles from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync)",
+ "palette": "#a78bfa",
+ "layout": "ledger",
+ "port": 37250,
+ "defaults": [
+  180.0,
+  29.5,
+  3.0,
+  15.0
+ ],
+ "result": [
+  6.1,
+  183.0,
+  198.0,
+  26.14
+ ],
+ "inputs": [
+  "Span (days, your number)",
+  "Cycle length (days)",
+  "Buffer (days)",
+  "Start day-of-year (1-366)"
+ ],
+ "outputs": [
+  "Full cycles in span",
+  "Total with buffer (days)",
+  "End day-of-year (count)",
+  "Total weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M84 14 A48 48 0 1 0 84 106 A38 38 0 1 1 84 14Z\" fill=\"#a78bfa\"/><circle cx=\"94\" cy=\"34\" r=\"5\" fill=\"#a78bfa\"/></svg>"
+}
